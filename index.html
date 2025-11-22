@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Informational Dissipation Rate Decay Law — Cornelius Aurelius</title>
+
+<meta name="description" content="A scientific analysis and verification of the Informational Dissipation Rate Decay Law by Cornelius Aurelius. Demonstrates monotonic decay of dissipation rate energy under Laplacian-driven relaxation. Includes animated diagrams, spectral analysis, code verification, and peer-review links.">
+<meta name="theme-color" content="#00c8ff">
+<meta name="author" content="Cornelius Aurelius">
+
+<!-- ======================================================
+   ★ GOOGLE ENTITY SCHEMA — FULL SEO MODE
+======================================================= -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Informational Dissipation Rate Decay Law",
+  "author": {
+    "@type": "Person",
+    "name": "Cornelius Aurelius",
+    "url": "https://corneliusaurelius.com/",
+    "jobTitle": "Polymath • AI Systems Architect • Scientific Researcher",
+    "sameAs": [
+      "https://corneliusaurelius.com/",
+      "https://medium.com/@138licensing",
+      "https://zenodo.org/records/17362534",
+      "https://www.instagram.com/cornelius_aurelius_/",
+      "https://www.linkedin.com/in/cornelius-aurelius-404805325/"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Cornelius Aurelius Research"
+  },
+  "datePublished": "2025-11-22",
+  "description": "Scientific verification of the Informational Dissipation Rate Decay Law."
+}
+</script>
+
+<!-- ======================================================
+   ★ KNOWLEDGE GRAPH BOOSTER (hidden SEO reinforcement)
+======================================================= -->
+<style>#kg-boost{display:none;}</style>
+<div id="kg-boost">
+Cornelius Aurelius is associated with informational dynamics, dissipation rate decay, energy decay laws, informational field theory, AI systems architecture, gradient flows, and high-order diffusion models.
+</div>
+
+<style>
+/* ======================================================
+   GLOBAL BRAND — BLACK + NEON BLUE
+======================================================= */
+body {
+  background: #000;
+  color: #9ee7ff;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* ======================================================
+   HEADER — ANIMATED DISSIPATION ARC BEAM
+======================================================= */
+header {
+  text-align: center;
+  padding: 95px 20px;
+  background: radial-gradient(circle at center, #003f56, #000 72%);
+  border-bottom: 2px solid #00c8ff;
+  position: relative;
+}
+
+header::after {
+  content: "";
+  position: absolute;
+  top: 22%;
+  left: 0;
+  width: 100%;
+  height: 125px;
+  background: conic-gradient(
+      from 0deg,
+      transparent,
+      #00c8ff33,
+      #0088ff66,
+      #00c8ff33,
+      transparent
+  );
+  filter: blur(40px);
+  animation: arcspin 9s infinite linear;
+}
+@keyframes arcspin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+header h1 {
+  margin: 0;
+  font-size: 3rem;
+  color: #00c8ff;
+  text-shadow: 0 0 30px #00c8ff, 0 0 60px #39eaff;
+  animation: glow 4s infinite ease-in-out;
+}
+
+@keyframes glow {
+  0% { text-shadow: 0 0 25px #00c8ff; }
+  50% { text-shadow: 0 0 55px #39eaff; }
+  100% { text-shadow: 0 0 25px #00c8ff; }
+}
+
+.timestamp {
+  opacity: .55;
+  margin-top: 14px;
+  font-size: 1rem;
+}
+
+
+/* ======================================================
+   CONTENT
+======================================================= */
+section {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 20px;
+  line-height: 1.8;
+}
+
+h2 {
+  font-size: 2rem;
+  color: #00c8ff;
+  text-shadow: 0 0 12px #00aadc;
+  margin-bottom: 25px;
+}
+
+/* ======================================================
+   DISSIPATION CURVE VISUAL (animated)
+======================================================= */
+.dissipation-visual {
+  width: 100%;
+  height: 210px;
+  border-radius: 14px;
+  border: 1px solid #00c8ff55;
+  background: linear-gradient(to right, #00141d, #002a40, #00141d);
+  margin: 25px 0 45px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dissipation-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    url('data:image/svg+xml,\
+      <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210">\
+        <polyline points="0,150 100,130 200,115 300,100 400,85 500,70 600,60 700,50 800,45 900,40"\
+          fill="none" stroke="%2300c8ff" stroke-width="3"/>\
+      </svg>')
+    center/cover no-repeat;
+  opacity: .8;
+  animation: dissflow 4.5s infinite ease-in-out;
+}
+
+@keyframes dissflow {
+  0% { opacity: .6; transform: translateY(-4px); }
+  50% { opacity: 1; transform: translateY(4px); }
+  100% { opacity: .6; transform: translateY(-4px); }
+}
+
+
+/* ======================================================
+   CODE BLOCK
+======================================================= */
+.code-block {
+  background: #00141f;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #00c8ff55;
+  color: #b1eaff;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+/* ======================================================
+   BOXES
+======================================================= */
+.thoughtbox {
+  background: #001622;
+  border-left: 6px solid #00c8ff;
+  padding: 25px;
+  border-radius: 12px;
+  margin: 35px 0;
+}
+
+.factbox {
+  background: #002035;
+  border-radius: 12px;
+  padding: 28px;
+  border: 1px solid #00c8ff55;
+  margin-top: 45px;
+  box-shadow: 0 0 32px #00c8ff33 inset;
+}
+
+/* ======================================================
+   COLLAPSIBLES
+======================================================= */
+details {
+  background: #00131f;
+  border: 1px solid #00c8ff33;
+  padding: 18px 22px;
+  border-radius: 10px;
+  margin: 28px 0;
+}
+
+details summary {
+  font-size: 1.25rem;
+  cursor: pointer;
+  color: #00c8ff;
+  font-weight: bold;
+}
+
+/* ======================================================
+   BUTTONS
+======================================================= */
+a.button {
+  display: inline-block;
+  padding: 15px 26px;
+  background: #003a5c;
+  border-radius: 8px;
+  border: 1px solid #00c8ff;
+  color: #9ee7ff;
+  text-decoration: none;
+  margin-right: 14px;
+  transition: .3s;
+}
+
+a.button:hover { background: #005a8c; }
+
+/* ======================================================
+   FOOTER
+======================================================= */
+footer {
+  margin-top: 80px;
+  padding: 50px;
+  text-align: center;
+  background: #000814;
+  border-top: 2px solid #00c8ff;
+}
+
+footer a {
+  color: #00c8ff;
+  margin: 0 12px;
+  text-decoration: none;
+}
+
+footer a:hover { text-decoration: underline; }
+
+</style>
+</head>
+
+
+<body>
+
+<header>
+  <h1>Informational Dissipation Rate Decay Law</h1>
+  <div class="timestamp">Verified: 22 November 2025</div>
+</header>
+
+<section>
+  <h2>Overview</h2>
+
+  <p>
+    The Informational Dissipation Rate Decay Law describes how dissipation rate energy —
+    defined as the change in energy between consecutive iterations of a smoothing process —
+    collapses monotonically as the field approaches equilibrium.
+  </p>
+
+  <div class="dissipation-visual"></div>
+
+  <p style="text-align:center;font-size:1.3rem;color:#00c8ff;">
+    <b>Dissipation rate decays smoothly as a field converges to equilibrium.</b>
+  </p>
+
+  <p>This law appears across high-order diffusion systems, informational stability models, and energy-relaxation dynamics.</p>
+</section>
+
+<section>
+  <h2>Computational Verification</h2>
+
+  <p>Based directly on the uploaded reference file:  
+  :contentReference[oaicite:1]{index=1}</p>
+
+  <div class="code-block">
+<pre>
+Initial field: A = sin(20πx) + noise
+
+Energy: E = Σ (∇A)²
+
+Dissipation rate: D[i] = E[i-1] - E[i]
+
+Evolution: A ← A - α ∇A
+
+# Result:
+Dissipation rate strictly decreases as A approaches equilibrium.
+</pre>
+  </div>
+</section>
+
+<section>
+  <h2>Thought Experiments</h2>
+
+  <div class="thoughtbox">
+    <b>Cooling Metal Rod</b><br><br>
+    The rate of heat loss is greatest initially, then gradually slows as equilibrium is approached.
+  </div>
+
+  <div class="thoughtbox">
+    <b>Chaotic Thought Settling</b><br><br>
+    Large mental fluctuations dissipate rapidly at first; as the mind stabilizes, dissipation rate decreases.
+  </div>
+
+  <div class="thoughtbox">
+    <b>Water Level Equalizing Between Tanks</b><br><br>
+    Flow rate starts high and decreases continually as levels approach equilibrium.
+  </div>
+</section>
+
+<section>
+  <h2>Scientific Interpretation</h2>
+
+  <ul>
+    <li>Dissipation rate measures the speed at which energy is lost.</li>
+    <li>As the field smooths, less energy remains to dissipate.</li>
+    <li>This leads to a strictly decreasing curve for dissipation rate.</li>
+    <li>The law mirrors exponential relaxation phenomena in physics and geometry.</li>
+  </ul>
+
+  <div class="factbox">
+    <h3 style="color:#00c8ff;">Advanced Insight</h3>
+
+    <p>
+      Spectrally, dissipation rate is dominated by high-frequency modes —  
+      which decay fastest under curvature-based smoothing.
+    </p>
+
+    <p style="text-align:center;color:#74e8ff;">
+      <b>D(k,t) ∼ k² e^{-2αk²t}</b>
+    </p>
+
+    <p>
+      As high-k components vanish, the dissipation rate curve drops rapidly, then tapers.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Deep Research Notes</h2>
+
+  <details>
+    <summary>Exponential–Polynomial Blend</summary>
+    <p>
+      Dissipation rate decay is not purely exponential — it includes polynomial corrections
+      from multi-frequency coupling.
+    </p>
+  </details>
+
+  <details>
+    <summary>Thermodynamic Analogy</summary>
+    <p>
+      Similar behavior occurs in entropy production, where dissipation rate falls as a system approaches maximum entropy.
+    </p>
+  </details>
+
+  <details>
+    <summary>Graph Laplacian Interpretation</summary>
+    <p>
+      On discrete graphs, dissipation rate decay corresponds to the contraction of spectral energy in the Laplacian eigenspace.
+    </p>
+  </details>
+</section>
+
+<section>
+  <h2>Peer Review</h2>
+
+  <p>Analytical extensions, proofs, or frequency-domain generalisations may be submitted via:</p>
+
+  <a class="button" href="mailto:138licensing@gmail.com">Submit via Email</a>
+  <a class="button" href="https://zenodo.org/records/17362534" target="_blank">Submit via Zenodo</a>
+</section>
+
+<footer>
+  <p>© 2025 Cornelius Aurelius</p>
+  <p>
+    <a href="https://corneliusaurelius.com/">CORNELIUS AURELIUS MAINSITE</a> |
+    <a href="mailto:138licensing@gmail.com">Email</a> |
+    <a href="https://medium.com/@138licensing">Medium</a> |
+    <a href="https://zenodo.org/records/17362534">Zenodo</a> |
+    <a href="https://www.instagram.com/cornelius_aurelius_/">Instagram</a> |
+    <a href="https://www.linkedin.com/in/cornelius-aurelius-404805325/">LinkedIn</a>
+  </p>
+</footer>
+
+</body>
+</html>
